@@ -1,0 +1,3 @@
+ETS2 Map Editor Dark Mode - 0.9.1 installer beta
+
+Before continuing, save your map, close ETS2 completely, and exit Dark Mode from its system tray menu. Setup will not close them for you.

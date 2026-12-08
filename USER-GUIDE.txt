@@ -1,0 +1,18 @@
+ETS2 MAP EDITOR DARK MODE By Rob - Installer 0.9.1 beta (launcher 0.9.0)
+Theme engine: 0.8.30 (unchanged)
+
+Supported test target: Windows 11 x64 (Intel/AMD); English ETS2 Map Editor.
+Not verified on every game build, Windows version, language or graphics setup.
+
+1. Close ETS2 and all previous Dark Mode launchers. Run the setup EXE.
+   Portable users: extract the ZIP to a writable folder and run
+   ETS2DarkModeApp.exe instead. Do not run both editions together.
+   Open ETS2 Map Editor Dark Mode from Start or the desktop.
+2. Start monitoring if not already running.
+3. Open ETS2 Map Editor as you normally do through Steam.
+4. In Content Browser, select Settings > Color scheme > Dark.
+5. Keep the launcher running. The close button can minimise to the tray.
+
+To stop: open the tray icon and choose Exit. The editor may stay dark until
+ETS2 is restarted. Save your work and restart without the launcher to restore
+the original theme. Do not run multiple versions together.
